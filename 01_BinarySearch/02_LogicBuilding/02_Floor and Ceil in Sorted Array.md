@@ -17,7 +17,7 @@ Explanation: The floor of 8 in the array is 8, and the ceiling of 8 in the array
 <H1>Solution: </H1>
 <ol>
   <li> Initiate floor and ceil to -1 </li>
-  <li> Three conditions nums[mid]==x, nums[mid]<x and nums[mid]>x </li>
+  <li> Three conditions nums[mid]==x, nums[mid]<x, nums[mid]>x </li>
   <li> 1st condition: return {x,x} </li>
   <li> 2nd condition: low = mid+1, floor = nums[mid] </li>
   <li> 3rd condition: high = mid-1, ceil = nums[mid] </li>
