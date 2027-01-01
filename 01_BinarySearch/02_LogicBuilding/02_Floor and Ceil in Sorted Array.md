@@ -15,11 +15,11 @@ Output: 8 8
 Explanation: The floor of 8 in the array is 8, and the ceiling of 8 in the array is also 8.
 <hr>
 <H1>Solution: </H1>
-<ol>
-  <li> Initiate floor and ceil to -1 </li>
-  <li> Three conditions: </li>
-  <li> 1st condition nums[mid]==x : return {x,x} </li>
-  <li> 2nd condition nums[mid]<x ": low = mid+1, floor = nums[mid] </li>
-  <li> 3rd condition nums[mid]>x : high = mid-1, ceil = nums[mid] </li>
-  <li> read questions carefully, its asking to return the numbers instead of index </li>
-</ol>
+## Solution:
+
+1. Initialize `floor` and `ceil` to `-1`.
+2. There are three conditions:
+   - **1st condition:** `nums[mid] == x` → return `{x, x}`.
+   - **2nd condition:** `nums[mid] < x` → `low = mid + 1`, `floor = nums[mid]`.
+   - **3rd condition:** `nums[mid] > x` → `high = mid - 1`, `ceil = nums[mid]`.
+3. Read the question carefully. It asks us to return the numbers instead of their indices.
