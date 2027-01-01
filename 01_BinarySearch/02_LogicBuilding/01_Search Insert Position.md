@@ -13,3 +13,5 @@ Input: nums = [1, 3, 5, 6], target = 2
 Output: 1
 
 Explanation: The target value 2 is not found in the array. However, it should be inserted at index 1 to maintain the sorted order of the array.
+<hr>
+this is same as finding lower bound
