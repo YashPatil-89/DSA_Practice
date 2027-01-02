@@ -15,10 +15,10 @@ Output: [-1, -1]
 Expalantion: The target is 6, which is not present in the array. Therefore, the output is [-1, -1].
 <hr>
 <h1>Solution: </h1>
-1. initialize lb and ub to -1.
-2. find lb and ub as done before.
-3. Handle edge cases:
-    1. lb == nums.size() or lb == -1 → No element greater than or equal to the target exists (depending on the implementation).
-    2.nums[lb] != target → An element exists at the lower bound, but it is not equal to the target. This means the target is not present in the array.
-4. If either condition is true, return {-1, -1}.
-5. Otherwise, return {lb, ub}.
+1. initialize lb and ub to -1. <br>
+2. find lb and ub as done before. <br>
+3. Handle edge cases: <br>
+    a) lb == nums.size() or lb == -1 → No element greater than or equal to the target exists (depending on the implementation). <br>
+    b) nums[lb] != target → An element exists at the lower bound, but it is not equal to the target. This means the target is not present in the array. <br>
+4. If either condition is true, return {-1, -1}. <br>
+5. Otherwise, return {lb, ub}. <br>
