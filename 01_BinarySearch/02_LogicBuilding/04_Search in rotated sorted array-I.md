@@ -16,8 +16,8 @@ Explanation: Here, the target is 3. Since 3 is not present in the given rotated 
 <hr>
 <h1> Solution: </h1>
 
-1.Initialize low = 0 and high = n - 1.
-2.Calculate mid and check if nums[mid] == k. If yes, return mid.
-3.Check which half of the array is sorted (left or right).
-4.If the target lies within the sorted half, search there; otherwise, search the other half.
-5.Repeat until the target is found or low > high. If not found, return -1.
+1.Initialize low = 0 and high = n - 1. <br>
+2.Calculate mid and check if nums[mid] == k. If yes, return mid. <br>
+3.Check which half of the array is sorted (left or right). <br>
+4.If the target lies within the sorted half, search there; otherwise, search the other half. <br>
+5.Repeat until the target is found or low > high. If not found, return -1. <br>
